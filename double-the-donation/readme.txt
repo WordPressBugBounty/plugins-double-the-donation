@@ -1,7 +1,7 @@
 === Double the Donation - A workplace giving tool ===
 Contributors: kanwei_doublethedonation
 Tags: matching gifts, donation matching, double the donation
-Tested up to: 6.8
+Tested up to: 7.1.5
 Stable tag: 3.1.0
 Requires at least: 3.0
 Requires PHP: 5.6.20
